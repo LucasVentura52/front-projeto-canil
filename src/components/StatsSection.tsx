@@ -19,7 +19,6 @@ const stats: StatItem[] = [
 
 export default function StatsSection() {
   const [isVisible, setIsVisible] = useState(false);
-  const containerRef = useState<HTMLElement | null>(null);
 
   useEffect(() => {
     const observer = new IntersectionObserver(

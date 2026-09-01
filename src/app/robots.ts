@@ -1,8 +1,9 @@
 export default function robots() {
-  return `
-User-agent: *
-Allow: /
-
-Sitemap: https://patasecia.com.br/sitemap.xml
-`.trim();
+  return {
+    rules: {
+      userAgent: "*",
+      allow: "/",
+    },
+    sitemap: "https://patasecia.com.br/sitemap.xml",
+  };
 }

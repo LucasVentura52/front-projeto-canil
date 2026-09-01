@@ -1,5 +1,4 @@
 import { site } from "@/config/site";
-import { dogs } from "@/data/dogs";
 import { blogPosts } from "@/data/blog";
 
 export default function sitemap() {

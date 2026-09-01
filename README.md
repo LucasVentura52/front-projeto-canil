@@ -1,6 +1,6 @@
 # Canil Patas & Cia
 
-Site profissional para o Canil Patas & Cia — plataforma de adoção responsável de cães.
+Site profissional para o Canil Patas & Cia. Plataforma de adoção responsável de cães.
 
 ## Tecnologias
 
@@ -33,14 +33,14 @@ src/
 
 ## Funcionalidades
 
-- **Home** — Hero animado, estatísticas com contadores, cães em destaque, etapas de adoção, depoimentos, CTA
-- **Adoção** — Catálogo com busca por nome/raça, filtros de porte e sexo, FAQ interativo
-- **Sobre** — Timeline histórica, missão, valores, equipe
-- **Blog** — Lista de artigos, leitura com renderização markdown, metadados SEO
-- **Contato** — Formulário com validação, informações de contato, mapa
-- **Responsivo** — Layout adaptável para mobile, tablet e desktop
-- **Acessibilidade** — Navegação por teclado, labels ARIA, foco visível
-- **SEO** — Sitemap, robots.txt, Open Graph, meta tags dinâmicas
+- **Home**: Hero animado, estatísticas com contadores, cães em destaque, etapas de adoção, depoimentos, CTA
+- **Adoção**: Catálogo com busca por nome/raça, filtros de porte e sexo, FAQ interativo
+- **Sobre**: Timeline histórica, missão, valores, equipe
+- **Blog**: Lista de artigos, leitura com renderização markdown, metadados SEO
+- **Contato**: Formulário com validação, informações de contato, mapa
+- **Responsivo**: Layout adaptável para mobile, tablet e desktop
+- **Acessibilidade**: Navegação por teclado, labels ARIA, foco visível
+- **SEO**: Sitemap, robots.txt, Open Graph, meta tags dinâmicas
 
 ## Como Executar
 

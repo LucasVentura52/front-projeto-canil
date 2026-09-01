@@ -199,7 +199,7 @@ export default function Home() {
                   "Após a aprovação, finalize a adoção com todo o kit de boas-vindas e acompanhamento veterinário.",
                 icon: "❤️",
               },
-            ].map((item, index) => (
+            ].map((item) => (
               <div
                 key={item.step}
                 className="relative bg-white p-8 rounded-2xl shadow-sm hover:shadow-lg transition-all duration-300 text-center border border-warm-light/20 group"
